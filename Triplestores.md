@@ -7,5 +7,5 @@ We are considering using a triplestore as the storage backend for Minerva. This 
 | **Named graphs** | Excellent support. | No support currently (triples only). |
 | **Reasoning approach** | Reasoning [not supported by default in quads mode](https://wiki.blazegraph.com/wiki/index.php/InferenceAndTruthMaintenance#Inference_and_Quads). Reasoning rules operate on all triples in graph; results materialized ahead of time. Query using SPARQL. | Import ontology separately from data. Can also separately add rules. Results materialized ahead of time. Query using SPARQL. |
 | **Object property assertion reasoning** | "RDFS+", no property chains by default (but can implement rules) | OWL 2 RL; can add datalog-based rules |
-| **Import and materialize [go-plus.owl](http://purl.obolibrary.org/obo/go/extensions/go-plus.owl)** on 13" Macbook Pro |  | 2 hours |
-| **Import and materialize [go-lego.owl](http://purl.obolibrary.org/obo/go/extensions/go-lego.owl)** on 13" Macbook Pro |  | 20 hours |
+| **Import and materialize [go-plus.owl](http://purl.obolibrary.org/obo/go/extensions/go-plus.owl)** *on 13" Macbook Pro* |  | 2 hours |
+| **Import and materialize [go-lego.owl](http://purl.obolibrary.org/obo/go/extensions/go-lego.owl)** *on 13" Macbook Pro* |  | 20 hours |
