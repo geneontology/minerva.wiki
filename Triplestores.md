@@ -1,0 +1,1 @@
+We are considering using a triplestore as the storage backend for Minerva. This page collects some feature comparisons relevant to Minerva.
