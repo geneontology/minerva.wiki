@@ -5,6 +5,8 @@ We are considering using a triplestore as the storage backend for Minerva. This 
 | **URL** | https://www.blazegraph.com | http://www.cs.ox.ac.uk/isg/tools/RDFox/ |
 | **License** | gplv2/commercial | [academic](http://www.cs.ox.ac.uk/isg/tools/RDFox/RDFox_Academic_Licence.txt) |
 | **Named graphs** | Excellent support. | No support currently (triples only). |
+| **Aggregates (SPARQL 1.1)** *e.g. COUNT*| yes | no |
+| **Property paths (SPARQL 1.1)** | yes | no |
 | **Reasoning approach** | Reasoning [not supported by default in quads mode](https://wiki.blazegraph.com/wiki/index.php/InferenceAndTruthMaintenance#Inference_and_Quads). Reasoning rules operate on all triples in graph; results materialized ahead of time. Query using SPARQL. | Import ontology separately from data. Can also separately add rules. Results materialized ahead of time. Query using SPARQL. |
 | **Object property assertion reasoning** | "RDFS+", no property chains by default (but can implement rules) | OWL 2 RL; can add datalog-based rules |
 | **Logical definition type inference** | no | yes |
