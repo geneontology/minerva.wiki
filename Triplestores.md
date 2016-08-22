@@ -1,4 +1,4 @@
-We are considering using a triplestore as the storage backend for Minerva. This page collects some feature comparisons relevant to Minerva.
+We are considering using a triplestore as the storage backend for Minerva. This page collects some feature comparisons relevant to Minerva. Some of these features are relevant to using the triplestore as an object property reasoning engine, whether or not it is used for storage.
 
 |     | Blazegraph | RDFox |
 | --- | ---------- | ----- |
