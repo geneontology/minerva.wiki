@@ -4,6 +4,24 @@ https://github.com/geneontology/minerva/issues/295
 http://noctua-dev.berkeleybop.org:6800/taxa/
 returns e.g.
 ```
-{"taxa":["NCBITaxon:4896","NCBITaxon:7227","NCBITaxon:9606","NCBITaxon:9823","NCBITaxon:10090","NCBITaxon:7955","NCBITaxon:6239","NCBITaxon:559292","NCBITaxon:44689","NCBITaxon:8355","NCBITaxon:8364","NCBITaxon:10116","NCBITaxon:3702"]
+{
+  "taxa": [
+    {
+      "id": "NCBITaxon:559292",
+      "label": "Saccharomyces cerevisiae S288C"
+    },
+    {
+      "id": "NCBITaxon:7955",
+      "label": "Danio rerio"
+    },
+    {
+      "id": "NCBITaxon:9606",
+      "label": "Homo sapiens"
+    },
+    {
+      "id": "NCBITaxon:6239",
+      "label": "Caenorhabditis elegans"
+    }
+  ]
 }
 ```
