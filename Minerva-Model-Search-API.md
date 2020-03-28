@@ -11,7 +11,8 @@ Notes:
 |---|---|---|---|
 |taxon|int, curie, or IRI|Finds models that incorporate a gene in the specified taxon|http://noctua-dev.berkeleybop.org:6800/search/?taxon=7955|
 |gp|curie or IRI|find models by gene|http://noctua-dev.berkeleybop.org:6800/search/?gp=WB:WBGene00011979 http://noctua-dev.berkeleybop.org:6800/search/?gp=http://identifiers.org/wormbase/WBGene00001865|
-|term|curie or IRI|Finds models that used the specific ontology term or one of its descendants.  Applies to any loaded ontology (e.g. GO, CL, some anatomy ontologies..)|http://noctua-dev.berkeleybop.org:6800/search/?term=http://purl.obolibrary.org/obo/WBbt_0006748|
+|term|curie or IRI|Finds models that used the specific ontology term (need to add 'expand' parameter for closure search).  Applies to any loaded ontology (e.g. GO, CL, some anatomy ontologies..)|http://noctua-dev.berkeleybop.org:6800/search/?term=http://purl.obolibrary.org/obo/WBbt_0006748|
+|expand|no value|If added to a search request that includes an ontology term, will add the subclasses of the search term to the search ("query expansion")|http://noctua-dev.berkeleybop.org:6800/search/?term=http://purl.obolibrary.org/obo/GO_0140312&expand=|
 |pmid|curie|(No IRI for this one)|http://noctua-dev.berkeleybop.org:6800/search/?pmid=PMID:17728253|
 |state|{development, production, closed, review, delete}|   |http://noctua-dev.berkeleybop.org:6800/search/?state=review|
 |contributor|ORCID IRI|   |http://noctua-dev.berkeleybop.org:6800/search/?contributor=http://orcid.org/0000-0002-1706-4196|
