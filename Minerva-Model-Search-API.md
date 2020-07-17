@@ -1,5 +1,5 @@
 Testing service for developers running at:
-http://noctua-dev.berkeleybop.org:6800/search/
+http://noctua-dev.berkeleybop.org:6800/search/models/
 
 Notes:
 * The service responds to either GET or POST HTTP requests.  
@@ -9,20 +9,20 @@ Notes:
 
 |Parameter|Format|Comment|Example|
 |---|---|---|---|
-|taxon|int, curie, or IRI|Finds models that incorporate a gene in the specified taxon|http://noctua-dev.berkeleybop.org:6800/search/?taxon=7955|
-|gp|curie or IRI|find models by gene|http://noctua-dev.berkeleybop.org:6800/search/?gp=WB:WBGene00011979 http://noctua-dev.berkeleybop.org:6800/search/?gp=http://identifiers.org/wormbase/WBGene00001865|
-|term|curie or IRI|Finds models that used the specific ontology term (need to add 'expand' parameter for closure search).  Applies to any loaded ontology (e.g. GO, CL, some anatomy ontologies..)|http://noctua-dev.berkeleybop.org:6800/search/?term=http://purl.obolibrary.org/obo/WBbt_0006748|
-|expand|no value|If added to a search request that includes an ontology term, will add the subclasses of the search term to the search ("query expansion")|http://noctua-dev.berkeleybop.org:6800/search/?term=http://purl.obolibrary.org/obo/GO_0140312&expand=|
-|pmid|curie|(No IRI for this one)|http://noctua-dev.berkeleybop.org:6800/search/?pmid=PMID:17728253|
-|state|{development, production, closed, review, delete}|   |http://noctua-dev.berkeleybop.org:6800/search/?state=review|
-|contributor|ORCID IRI|   |http://noctua-dev.berkeleybop.org:6800/search/?contributor=http://orcid.org/0000-0002-1706-4196|
-|group|group IRI|   |http://noctua-dev.berkeleybop.org:6800/search/?group=http://www.wormbase.org|
-|exactdate|YYYY-MM-DD|Only models created/updated? on exactly that date|http://noctua-dev.berkeleybop.org:6800/search/?exactdate=2019-07-12|
-|date|YYYY-MM-DD|Could be called start date. Returns models created/updated on or after the specified date|http://noctua-dev.berkeleybop.org:6800/search/?date=2019-07-12|
-|dateend|YYYY-MM-DD|Use with date to provide a range for the search|http://noctua-dev.berkeleybop.org:6800/search/?date=2019-07-12&&dateend=2020-01-12|
-|offset|int|Use with limit to step (page) through long result lists|http://noctua-dev.berkeleybop.org:6800/search/?taxon=7955&offset=10&limit=10
-|limit|int|defaults to 1000 if not specified|http://noctua-dev.berkeleybop.org:6800/search/?gp=WB:WBGene00001865&limit=5|
-|count|   |No parameter.  If present, will just return the count of the results that would be obtained given the other parameters added|http://noctua-dev.berkeleybop.org:6800/search/?taxon=7955&count|
+|taxon|int, curie, or IRI|Finds models that incorporate a gene in the specified taxon|http://noctua-dev.berkeleybop.org:6800/search/models/?taxon=7955|
+|gp|curie or IRI|find models by gene|http://noctua-dev.berkeleybop.org:6800/search/models/?gp=WB:WBGene00011979 http://noctua-dev.berkeleybop.org:6800/search/models/?gp=http://identifiers.org/wormbase/WBGene00001865|
+|term|curie or IRI|Finds models that used the specific ontology term (need to add 'expand' parameter for closure search).  Applies to any loaded ontology (e.g. GO, CL, some anatomy ontologies..)|http://noctua-dev.berkeleybop.org:6800/search/models/?term=http://purl.obolibrary.org/obo/WBbt_0006748|
+|expand|no value|If added to a search request that includes an ontology term, will add the subclasses of the search term to the search ("query expansion")|http://noctua-dev.berkeleybop.org:6800/search/models/?term=http://purl.obolibrary.org/obo/GO_0140312&expand=|
+|pmid|curie|(No IRI for this one)|http://noctua-dev.berkeleybop.org:6800/search/models/?pmid=PMID:17728253|
+|state|{development, production, closed, review, delete}|   |http://noctua-dev.berkeleybop.org:6800/search/models/?state=review|
+|contributor|ORCID IRI|   |http://noctua-dev.berkeleybop.org:6800/search/models/?contributor=http://orcid.org/0000-0002-1706-4196|
+|group|group IRI|   |http://noctua-dev.berkeleybop.org:6800/search/models/?group=http://www.wormbase.org|
+|exactdate|YYYY-MM-DD|Only models created/updated? on exactly that date|http://noctua-dev.berkeleybop.org:6800/search/models/?exactdate=2019-07-12|
+|date|YYYY-MM-DD|Could be called start date. Returns models created/updated on or after the specified date|http://noctua-dev.berkeleybop.org:6800/search/models/?date=2019-07-12|
+|dateend|YYYY-MM-DD|Use with date to provide a range for the search|http://noctua-dev.berkeleybop.org:6800/search/models/?date=2019-07-12&&dateend=2020-01-12|
+|offset|int|Use with limit to step (page) through long result lists|http://noctua-dev.berkeleybop.org:6800/search/models/?taxon=7955&offset=10&limit=10
+|limit|int|defaults to 1000 if not specified|http://noctua-dev.berkeleybop.org:6800/search/models/?gp=WB:WBGene00001865&limit=5|
+|count|   |No parameter.  If present, will just return the count of the results that would be obtained given the other parameters added|http://noctua-dev.berkeleybop.org:6800/search/models/?taxon=7955&count|
 
 
 Response example:
