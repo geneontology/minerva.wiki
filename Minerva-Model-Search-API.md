@@ -9,6 +9,7 @@ Notes:
 
 |Parameter|Format|Comment|Example|
 |---|---|---|---|
+|id|curie or IRI|Gets model by its id|http://noctua-dev.berkeleybop.org:6800/search/models/?id=gomodel:5b91dbd100000826|
 |taxon|int, curie, or IRI|Finds models that incorporate a gene in the specified taxon|http://noctua-dev.berkeleybop.org:6800/search/models/?taxon=7955|
 |gp|curie or IRI|find models by gene|http://noctua-dev.berkeleybop.org:6800/search/models/?gp=WB:WBGene00011979 http://noctua-dev.berkeleybop.org:6800/search/models/?gp=http://identifiers.org/wormbase/WBGene00001865|
 |term|curie or IRI|Finds models that used the specific ontology term (need to add 'expand' parameter for closure search).  Applies to any loaded ontology (e.g. GO, CL, some anatomy ontologies..)|http://noctua-dev.berkeleybop.org:6800/search/models/?term=http://purl.obolibrary.org/obo/WBbt_0006748|
